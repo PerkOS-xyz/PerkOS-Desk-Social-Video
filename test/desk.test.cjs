@@ -15,7 +15,8 @@ test('desk has the required format 1 metadata', () => {
     assertText(desk[key]);
   }
   assertText(desk.sparky.greeting);
-  assert.ok(Array.isArray(desk.sparky.groups));
+  // PerkOS Runtime refuses an empty list: leave groups out to show every group.
+  assert.ok(desk.sparky.groups === undefined || (Array.isArray(desk.sparky.groups) && desk.sparky.groups.length > 0));
   assert.ok(Array.isArray(desk.home));
 });
 
