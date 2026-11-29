@@ -1,13 +1,12 @@
 {
   "id": "social-video",
   "format": 1,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "tier": "public",
   "name": "Social Video",
   "description": "Turn real product screens into short videos and posts for X, TikTok, and Instagram.",
   "sparky": {
-    "greeting": "Set up your product, recording window, and social accounts to prepare a video and post for each network.",
-    "groups": []
+    "greeting": "Set up your product, recording window, and social accounts to prepare a video and post for each network."
   },
   "home": [],
   "seats": [
