@@ -2,6 +2,8 @@
 
 A PerkOS Runtime desk template that turns a product's real screens into short videos and posts for X, TikTok, Instagram and other networks.
 
+[PerkOS Runtime](https://perkos.xyz/runtime) is the desktop app of [PerkOS AI](https://perkos.xyz), where a small business runs its own team of AI agents on a shared board and approves every result.
+
 ## The team
 
 | Seat | Does |
